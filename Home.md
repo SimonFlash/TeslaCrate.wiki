@@ -6,7 +6,7 @@ Status: Active -> New features and updates are in development
 
 ## Reference Links
 
-[Sponge Thread](https://forums.spongepowered.org/t/activetime-hourglass-flowing-sand-the-simple-playtime-logger/18757)  
+[Sponge Thread](https://forums.spongepowered.org/t/teslacrate-key-shockingly-powerful-crates/19116)  
 [GitHub](https://github.com/SimonFlash/TeslaCrate)  
 [Downloads](https://github.com/SimonFlash/TeslaCrate/releases)  
 [Support Discord](https://discordapp.com/invite/4wayq37)  
