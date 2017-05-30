@@ -1,0 +1,99 @@
+TeslaCrate - Developed by Simon_Flash (mcsimonflash@gmail.com)  
+Current Version: 1.0.0   
+Status: Active -> New features and updates are in development  
+
+***
+
+## Command List
+`<Required>` - Required argument. Necessary to run any TeslaCrate command  
+`[Optional]` - Optional argument. If one is declared, all others must be as well.  
+
+`/TeslaCrate`: Opens the in-game documentation  
+`/TeslaCrate DeleteLoc [World] [Position]`: Deletes a crate location  
+`/TeslaCrate GiveKey <User> <Crate> <Quantity>`: Gives a user crate keys  
+`/TeslaCrate ListKeys [User]`: Lists a user's crate keys  
+`/TeslaCrate Lookup [Flags]`: Queries the crate registry for locations  
+`/TeslaCrate SetLoc <Crate> [World] [Position]`: Sets a crate location  
+
+***
+
+## Permission List
+`teslacrate.base`: Gives access to `/TeslaCrate` (required for commands)  
+`teslacrate.deleteloc.base`: Gives access to `DeleteLoc`  
+`teslacrate.givekey.base`: Gives access to `GiveKey`  
+`teslacrate.listkeys.base`: Gives access to `ListKeys`  
+ -> `teslacrate.listkeys.other`: Allows `ListKeys` to be used on others  
+`teslacrate.lookup.base`: Gives access to `Lookup`  
+`teslacrate.setloc.base`: Gives access to `SetLoc`  
+
+`teslacrate.crates.<Crate>.base`: Allows use of crate `Crate`
+
+***
+
+## TeslaCrate
+Usage: `/TeslaCrate`  
+Alias: `TeslaCrate, TCrate, tc`  
+Permission: `teslacrate.base`  
+
+Gives access to `/TeslaCrate`. Running this command will display the in-game documentation for TeslaCrate.
+
+***
+
+## DeleteLoc
+Usage: `/TeslaCrate DeleteLoc [World] [Position]`  
+ -> `World` is the world name of the location  
+ -> `Position` is the XYZ position of the location  
+Alias: `DeleteLoc`, `DelLoc`, `Del`, `dl`  
+Permission: `teslacrate.deleteloc.base`  
+
+Delete a crate location registered at `World`,`Position`. If no arguments are specified and the user of the command is a player, it will use the player's world and position.
+
+***
+
+## GiveKey
+Usage: `/TeslaCrate GiveKey <User> <Crate> <Quantity>`  
+ -> `User` is the name of a User  
+ -> `Crate` is the name of a crate  
+ -> `Quantity` is a integer greater than zero  
+Alias: `GiveKey`, `Give`, `gk`  
+Permission: `teslacrate.givekey.base`  
+
+Gives the `User` `Quantity` number of keys for `Crate` crate.
+
+***
+
+## ListKeys
+Usage: `/TeslaCrate ListKeys [User]`  
+ -> `User` is the name of a User  
+Alias: `ListKeys`, `Keys`, `lk`, `/ListKeys`, `/Keys`  
+Permissions: `teslacrate.listkeys.base`, `teslacrate.listkeys.other`  
+
+Lists the number of **virtual** keys `User` has. If no user is specified and the user of the command is a player, it will use the player.
+
+***
+
+## Lookup
+Usage: `/TeslaCrate Lookup [Flags]`  
+ -> `Flags` are any number of the following flags-  
+   - `-c:Crate`: Name of a crate  
+   - `-p:Position`: Comma separated position (X,Y,Z)  
+   - `-r:Radius`: Radius around the player (must be player)  
+   - `-w:World`: Name of a world  
+
+Alias: `Lookup`, `lu`  
+Permission: `teslacrate.lookup.base`  
+
+Sorts through the crate registry to find all entries matching the given flags. Running this command without flags will display a list of all registered crate locations on the server.
+
+***
+
+## SetLoc
+Usage: `/TeslaCrate SetLoc <Crate> [World] [Position]`  
+ -> `World` is the world name of the location  
+ -> `Position` is the XYZ position of the location  
+Alias: `SetLoc`, `Set`, `sl`  
+Permission: `teslacrate.setloc.base`  
+
+Sets a `Crate` crate location registered at `World`,`Position`. If no arguments are specified and the user of the command is a player, it will use the player's world and position.
+
+***
