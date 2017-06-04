@@ -1,5 +1,5 @@
 TeslaCrate - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.0.0  
+Current Version: 1.0.1  
 Status: Active -> New features and updates are in development
 
 ***
@@ -19,9 +19,32 @@ TeslaCrate is the shockingly powerful crates plugin designed to provide servers 
 
 ***
 
+## Upcoming
+
+The following is a list of features planned for an upcoming version of TeslaCrate. These concepts have already been accepted and will be implemented, so please do not suggest them. If there is something you think you have to add to the idea, feel free to talk with me on Discord above.
+
+ * Different key types for one crate
+ * GUI interface for opening crates
+ * More item configuration options
+ * Configurable crate messages
+ * Crate particles and effects
+ * Pixelmon reward config type
+ * Control over item announcements
+ * Default relative position settings
+
+***
+
 ## Installation
 
-TeslaCrate isn't all fun and games and there is a pretty sizable amount of configuration to be set up beforehand. Thankfully, I've provided a pretty detailed walkthrough in the Configuration page below to help get you started! If you can't find what you're looking for there, feel free to hop on the Support Discord and ask for assistance!
+Installing TeslaCrate onto your server is a simple as uploading the latest release (see Downloads link above) to the mods directory of your Sponge server. Unfortunately, the hardest part is yet to come - configuration. If it's your first time using TeslaCrate, take a read through the Building Crates section and wiki page, both below. The power is yours to control!
+
+***
+
+## Building Crates
+
+Ever hear the saying, ["With great power comes great current squared times resistance?"](https://xkcd.com/643/) Probably not. However, TeslaCrate is packed with all kinds of configuration options to help meet your server's needs, and as a result can be pretty overloading. Thankfully, I've provided a pretty comprehensive walkthrough in the Building Crates page below to help get you started! If you can't find what you're looking for there, feel free to hop on the Support Discord and ask for assistance!
+
+***
 
 ## Wiki Pages
 
