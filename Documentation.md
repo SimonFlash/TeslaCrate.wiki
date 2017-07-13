@@ -1,5 +1,5 @@
 TeslaCrate - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.1.0   
+Current Version: 1.1.3   
 Status: Active -> New features and updates are in development  
 
 ***
