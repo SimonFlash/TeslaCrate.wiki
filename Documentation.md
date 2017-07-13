@@ -22,7 +22,7 @@ Status: Active -> New features and updates are in development
 ## Permission List
 `teslacrate.base`: Gives access to `/TeslaCrate` (required for commands)  
 `teslacrate.deleteloc.base`: Gives access to `DeleteLoc`  
-`teslacrate.forcecrate.base`: Gives access to `ForceCrate`
+`teslacrate.forcecrate.base`: Gives access to `ForceCrate`  
 `teslacrate.givekey.base`: Gives access to `GiveKey`  
 `teslacrate.listcrates.base`: Gives access to `ListCrates`  
  -> `teslacrate.listcrates.all`: Allows `ListCrates` to bypass crate permissions  
@@ -88,6 +88,8 @@ Aliases: `ListCrates`, `Crates`, `lc`, `/ListCrates`, `/Crates`
 Permissions: `teslacrate.listcrates.base`, `teslacrate.listcrates.all` 
 
 Lists the crates the user has permission for, or all crates if the user has `teslacrate.listcrates.all`. If the user has the permission `teslacrate.lookup.base`, they will be able to click a listing to lookup that crate.
+
+***
 
 ### ListKeys
 Usage: `/TeslaCrate ListKeys [User]`  
