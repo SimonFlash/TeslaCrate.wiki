@@ -10,6 +10,7 @@ Status: Active -> New features and updates are in development
 
 `/TeslaCrate`: Opens the in-game documentation  
 `/TeslaCrate DeleteLoc [World] [Position]`: Deletes a crate location  
+`/TeslaCrate ForceCrate <Player> <Crate> <Quantity>`: Force redeems a crate  
 `/TeslaCrate GiveKey <User> <Crate> <Quantity>`: Gives a user crate keys  
 `/TeslaCrate ListCrates`: Lists all crate types  
 `/TeslaCrate ListKeys [User]`: Lists a user's crate keys  
@@ -21,6 +22,7 @@ Status: Active -> New features and updates are in development
 ## Permission List
 `teslacrate.base`: Gives access to `/TeslaCrate` (required for commands)  
 `teslacrate.deleteloc.base`: Gives access to `DeleteLoc`  
+`teslacrate.forcecrate.base`: Gives access to `ForceCrate`
 `teslacrate.givekey.base`: Gives access to `GiveKey`  
 `teslacrate.listcrates.base`: Gives access to `ListCrates`  
  -> `teslacrate.listcrates.all`: Allows `ListCrates` to bypass crate permissions  
@@ -53,6 +55,18 @@ Aliases: `DeleteLoc`, `DelLoc`, `Del`, `dl`
 Permission: `teslacrate.deleteloc.base`  
 
 Delete a crate location registered at `World`,`Position`. If no arguments are specified and the user of the command is a player, it will use the player's world and position.
+
+***
+
+### ForceCrate
+Usage: `/TeslaCrate ForceCrate <Player> <Crate> <Quantity>`  
+ -> `Player` is the name of a Player  
+ -> `Crate` is the name of a crate  
+ -> `Quantity` is the number of times to redeem  
+Aliases: `ForceCrate`, `Force`, `fc`  
+Permission: `teslacrate.forcecrate.base`  
+
+Forces the `Player` to redeem the crate `Crate` `Quantity` number of times. This command does not check permissions, cooldown, or keys and is primarily for testing. A command to redeem crates normally is planned for a future update.
 
 ***
 
