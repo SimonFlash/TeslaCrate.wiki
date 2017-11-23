@@ -1,5 +1,5 @@
 TeslaCrate - Developed by Simon_Flash (mcsimonflash@gmail.com)  
-Current Version: 1.1.3  
+Current Version: 2.0.0  
 Status: Active -> New features and updates are in development
 
 ***
@@ -23,30 +23,22 @@ TeslaCrate is the shockingly powerful crates plugin designed to provide servers 
 
 The following is a list of features planned for an upcoming version of TeslaCrate. These concepts have already been accepted and will be implemented, so please do not suggest them. If there is something you think you have to add to the idea, feel free to send a message on Discord.
 
- * GUI interface for opening crates
- * More item configuration options
- * Configurable crate messages
- * Crate particles and effects
- * Pixelmon reward config type
- * Default relative position settings
- * Command to redeem crates
- * Different ways to process rewards
-
-***
-
-## Installation
-
-Installing TeslaCrate onto your server is a simple as uploading the latest release (see Downloads link above) to the mods directory of your Sponge server. Unfortunately, the hardest part is yet to come - building the crates themselves.
+ * Better menu navigation
+ * Custom effect components
+ * Smoother in-game editing
+ * Cleaner command internals
+ * Stronger entity management
 
 ***
 
 ## Building Crates
 
-Ever hear the saying, ["With great power comes great current squared times resistance?"](https://xkcd.com/643/) Probably not. However, TeslaCrate is packed with all kinds of configuration options to help meet your server's needs, and as a result can be pretty overloading.  If you can't find what you're looking for there, feel free to hop on the Support Discord and ask for assistance!
+Ever hear the saying, ["With great power comes great current squared times resistance"](https://xkcd.com/643/)? Probably not. However, TeslaCrate is packed with all kinds of configuration options to help meet your server's needs, and as a result can be pretty overloading. Use the [configuration](https://github.com/SimonFlash/TeslaCrate/wiki/Configuration) wiki to your advantage to learn the basics and develop an understanding of the system! If you can't find what you're looking for there, feel free to hop on the Support Discord and ask for assistance!
 
 ***
 
 ## Wiki Pages
 
+[Commands](https://github.com/SimonFlash/TeslaCrate/wiki/Commands)
 [Configuration](https://github.com/SimonFlash/TeslaCrate/wiki/Configuration)  
-[Documentation](https://github.com/SimonFlash/TeslaCrate/wiki/Documentation)
+[Permissions](https://github.com/SimonFlash/TeslaCrate/wiki/Permissions)
